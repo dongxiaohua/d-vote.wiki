@@ -12,4 +12,7 @@ skin-green	skin-green-light
 skin-purple	skin-purple-light	
 skin-red	skin-red-light	
 skin-black	skin-black-light
+添加sidebar-mini属性，可以是菜单栏合并时显示图标
+
+
 
