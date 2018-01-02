@@ -14,5 +14,15 @@ skin-red	skin-red-light
 skin-black	skin-black-light
 添加sidebar-mini属性，可以是菜单栏合并时显示图标
 
-
-
+### 导航栏
+ul添加**data-widget="tree"**属性，同时控制导航栏隐藏的a标签修改为**data-toggle="push-menu"**属性，通过以下js根据路径控制高亮及展开：
+<#--控制导航栏的js-->
+<script>
+  $("ul.treeview-menu a").each(function () {
+    if (window.location.href.startsWith(this.href)) {
+      $(this).parent("li").addClass("active");
+      $(this).parents().parents().parents("li").addClass("active");
+    }
+  });
+注意：不用引用app.js，如果用之前的方法，利用app.js控制，则需要将上面的**data-toggle**属性修改为**data-toggle="offcanvas"**
+(d-vote使用了原生模板)
